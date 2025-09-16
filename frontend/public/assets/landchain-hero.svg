@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" role="img" aria-labelledby="title desc" width="880" height="520">
+  <title id="title">Secure, verifiable land records</title>
+  <desc id="desc">Illustration showing a verified document, blockchain links, and a cadastral grid symbolising land parcels for a transparent and trusted land-records portal.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5FAFF"/>
+      <stop offset="1" stop-color="#EEF6FF"/>
+    </linearGradient>
+
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#93C5FD" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#93C5FD" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#1F3A8A" flood-opacity="0.12"/>
+    </filter>
+
+    <symbol id="block" viewBox="0 0 80 80">
+      <rect x="4" y="4" width="72" height="72" rx="12" fill="#ffffff" stroke="#3B82F6" stroke-width="2"/>
+      <path d="M18 28h44M18 40h44M18 52h32" stroke="#93C5FD" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+    </symbol>
+
+    <clipPath id="docClip">
+      <rect x="0" y="0" width="420" height="280" rx="20"/>
+    </clipPath>
+
+    <!-- Shield -->
+    <symbol id="shield" viewBox="0 0 120 140">
+      <path d="M60 10c18 10 36 10 46 12 0 40-6 80-46 106C20 102 14 62 14 22c10-2 28-2 46-12z"
+            fill="#FFFFFF" stroke="#1F3A8A" stroke-width="3"/>
+      <path d="M40 72l16 16 28-32" fill="none" stroke="#10B981" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <!-- Magnifying glass -->
+    <symbol id="search" viewBox="0 0 120 120">
+      <circle cx="52" cy="52" r="34" fill="#FFFFFF" stroke="#1F3A8A" stroke-width="4"/>
+      <line x1="80" y1="80" x2="112" y2="112" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    </symbol>
+
+    <style>
+      /* Responsive sizing if embedded inline */
+      @media (prefers-color-scheme: dark) {
+        .line { stroke: #60A5FA; }
+        .muted { stroke: #93C5FD; }
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bgGrad)"/>
+  <ellipse cx="650" cy="120" rx="220" ry="120" fill="url(#glowBlue)"/>
+  <ellipse cx="760" cy="360" rx="180" ry="120" fill="url(#glowBlue)"/>
+
+  <!-- Document card -->
+  <g transform="translate(300,90)" filter="url(#softShadow)">
+    <rect width="420" height="280" rx="20" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <g clip-path="url(#docClip)">
+      <!-- Header bar -->
+      <rect x="0" y="0" width="420" height="64" fill="#EFF6FF"/>
+      <circle cx="32" cy="32" r="10" fill="#3B82F6" opacity="0.18"/>
+      <rect x="56" y="24" width="180" height="16" rx="8" fill="#3B82F6" opacity="0.25"/>
+      <!-- Body lines -->
+      <rect x="32" y="92" width="276" height="14" rx="7" fill="#93C5FD" opacity="0.6"/>
+      <rect x="32" y="118" width="240" height="12" rx="6" fill="#93C5FD" opacity="0.45"/>
+      <rect x="32" y="142" width="180" height="12" rx="6" fill="#93C5FD" opacity="0.35"/>
+      <rect x="32" y="166" width="220" height="12" rx="6" fill="#93C5FD" opacity="0.35"/>
+      <rect x="32" y="190" width="200" height="12" rx="6" fill="#93C5FD" opacity="0.35"/>
+
+      <!-- Mini QR-like proof (hash visual) -->
+      <g transform="translate(330,96)">
+        <rect width="64" height="64" rx="6" fill="#F3F4F6" stroke="#E5E7EB"/>
+        <rect x="8" y="8" width="16" height="16" fill="#1F3A8A"/>
+        <rect x="24" y="8" width="8" height="8" fill="#1F3A8A"/>
+        <rect x="40" y="8" width="16" height="16" fill="#1F3A8A"/>
+        <rect x="8" y="24" width="8" height="8" fill="#1F3A8A"/>
+        <rect x="20" y="28" width="12" height="12" fill="#1F3A8A"/>
+        <rect x="40" y="32" width="8" height="8" fill="#1F3A8A"/>
+        <rect x="8" y="40" width="16" height="16" fill="#1F3A8A"/>
+        <rect x="36" y="48" width="20" height="8" fill="#1F3A8A"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Shield verification badge overlapping the document -->
+  <g transform="translate(610,210)" filter="url(#softShadow)">
+    <use href="#shield" width="120" height="140"/>
+  </g>
+
+  <!-- Blockchain blocks (right side) -->
+  <g transform="translate(730,130)">
+    <use href="#block" width="86" height="86"/>
+    <g transform="translate(0,108)"><use href="#block" width="86" height="86"/></g>
+    <g transform="translate(0,216)"><use href="#block" width="86" height="86"/></g>
+    <!-- Connectors -->
+    <path d="M86 40h24m-24 148h24m-24 148h24" stroke="#93C5FD" stroke-width="6" stroke-linecap="round" class="muted"/>
+    <circle cx="118" cy="40" r="6" fill="#3B82F6"/>
+    <circle cx="118" cy="188" r="6" fill="#3B82F6"/>
+    <circle cx="118" cy="336" r="6" fill="#3B82F6"/>
+  </g>
+
+  <!-- Cadastral grid (land parcels) -->
+  <g transform="translate(80,300)" opacity="0.95">
+    <rect x="0" y="0" width="360" height="160" rx="16" fill="#FFFFFF" stroke="#E5E7EB" filter="url(#softShadow)"/>
+    <!-- grid -->
+    <g transform="translate(16,16)">
+      <g stroke="#CBD5E1" stroke-width="2">
+        <rect x="0" y="0" width="328" height="128" fill="#FAFAFA" rx="10"/>
+        <!-- vertical -->
+        <path d="M82 0v128M164 0v128M246 0v128"/>
+        <!-- horizontal -->
+        <path d="M0 32h328M0 64h328M0 96h328"/>
+      </g>
+      <!-- highlighted parcel -->
+      <rect x="170" y="36" width="72" height="24" rx="4" fill="#E0F2FE" stroke="#38BDF8" stroke-width="2"/>
+      <!-- pin -->
+      <g transform="translate(206,20)">
+        <path d="M16 0c8 0 16 6.5 16 16 0 12-16 28-16 28S0 28 0 16C0 6.5 8 0 16 0z" fill="#3B82F6"/>
+        <circle cx="16" cy="16" r="6" fill="#FFFFFF"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Magnifying glass scanning parcels -->
+  <g transform="translate(420,370)">
+    <use href="#search" width="120" height="120"/>
+  </g>
+
+  <!-- subtle animated dotted path (optional, safe if animations disabled) -->
+  <path d="M440 200c40 0 72 16 96 40s40 56 88 56" fill="none" stroke="#93C5FD" stroke-width="3" stroke-dasharray="4 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-48" dur="6s" repeatCount="indefinite"/>
+  </path>
+</svg>
